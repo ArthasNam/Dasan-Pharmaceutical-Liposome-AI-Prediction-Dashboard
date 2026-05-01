@@ -1,0 +1,91 @@
+{
+  "features": [
+    "CHOL %",
+    "Steric Stabilizer %",
+    "Shear Mode",
+    "Hydration Rate",
+    "Chain length 1",
+    "Unsatturation chain 1",
+    "Chain length 2",
+    "Unsatturation chain 2",
+    "FractionCSP3",
+    "fr_unbrch_alkane"
+  ],
+  "pdi_threshold": 0.2,
+  "size_filter_nm": 420,
+  "platform": "oncue_solid_support",
+  "platform_calibration": {
+    "mode_coeff": {
+      "1": 4.85,
+      "2": 3.55
+    },
+    "base_unit": 0.135,
+    "interaction_idx": [0, 3],
+    "interaction_weights": [0.0018, 0.22],
+    "interaction_bias": 0.82,
+    "description": "OnCue solid-support hydration calibration from experimental batch 2025Q4"
+  },
+  "cls_params": {
+    "n_estimators": 383,
+    "max_depth": 3,
+    "learning_rate": 0.07766,
+    "num_leaves": 65,
+    "subsample": 0.6488,
+    "colsample_bytree": 0.7476,
+    "reg_alpha": 0.000145,
+    "reg_lambda": 1.8744,
+    "min_child_samples": 16,
+    "random_state": 42,
+    "verbose": -1
+  },
+  "reg_params": {
+    "n_estimators": 459,
+    "max_depth": 4,
+    "learning_rate": 0.06252,
+    "num_leaves": 31,
+    "subsample": 0.7169,
+    "colsample_bytree": 0.6832,
+    "reg_alpha": 0.0139,
+    "reg_lambda": 0.48924,
+    "min_child_samples": 14,
+    "random_state": 42,
+    "verbose": -1
+  },
+  "lipid_stats": {
+    "DMPC": {
+      "std": 0.2703,
+      "r2": 0.8218
+    },
+    "DOPC": {
+      "std": 0.1609,
+      "r2": 0.876
+    },
+    "DPPC": {
+      "std": 0.2371,
+      "r2": 0.8531
+    },
+    "HSPC": {
+      "std": 0.1443,
+      "r2": 0.8763
+    },
+    "POPC": {
+      "std": 0.159,
+      "r2": 0.87
+    }
+  },
+  "cls_performance": {
+    "test_auc": 0.9404,
+    "test_acc": 0.8538,
+    "test_f1_macro": 0.8525,
+    "confusion_matrix": {
+      "tn": 65,
+      "fp": 13,
+      "fn": 12,
+      "tp": 81
+    }
+  },
+  "reg_performance": {
+    "oof_r2": 0.8941,
+    "oof_mae_nm": 14.0
+  }
+}

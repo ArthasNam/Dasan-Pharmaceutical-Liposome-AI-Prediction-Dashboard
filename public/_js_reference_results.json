@@ -1,0 +1,37 @@
+[
+  {
+    "name": "HSPC-40/5/0/0.28",
+    "label": 0,
+    "label_str": "단분산",
+    "prob_poly": 0.0368,
+    "size_nm": 89.34
+  },
+  {
+    "name": "DOPC-40/0/0/0.44",
+    "label": 1,
+    "label_str": "다분산",
+    "prob_poly": 0.8502,
+    "size_nm": 130.85
+  },
+  {
+    "name": "DPPC-40/5/0/0.48",
+    "label": 0,
+    "label_str": "단분산",
+    "prob_poly": 0.1602,
+    "size_nm": 214.6
+  },
+  {
+    "name": "POPC-40/0/0/0.44",
+    "label": 1,
+    "label_str": "다분산",
+    "prob_poly": 0.7641,
+    "size_nm": 154.48
+  },
+  {
+    "name": "DMPC-0/0/0/0.48",
+    "label": 1,
+    "label_str": "다분산",
+    "prob_poly": 0.9968,
+    "size_nm": 219.24
+  }
+]
